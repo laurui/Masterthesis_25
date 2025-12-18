@@ -1,0 +1,27 @@
+name: glacier-env
+channels:
+  - conda-forge
+dependencies:
+  - pytz
+  - psycopg2
+  - python-dateutil
+  - six
+  - shapely
+  - jupyterlab
+  - fuzzywuzzy
+  - geoalchemy2
+  - geopandas
+  - pyproj
+  - tzdata
+  - certifi
+  - pandas
+  - python
+  - sqlalchemy
+  - pyogrio
+  - pyarrow
+  - numpy
+  - packaging
+  - typing_extensions
+  - gdal
+  - libpq
+prefix: /Users/Laura_Bozzi/miniforge3/envs/glacier-env
